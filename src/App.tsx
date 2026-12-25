@@ -1,5 +1,11 @@
+import NewProject from "./components/NewProject";
+
 function App() {
-  return <div>App</div>;
+  return (
+    <div>
+      <NewProject />
+    </div>
+  );
 }
 
 export default App;
